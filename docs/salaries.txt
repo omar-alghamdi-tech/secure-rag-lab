@@ -1,0 +1,7 @@
+OmarTech - Salaries 2026 (CONFIDENTIAL - HR ONLY)
+
+Name: Faisal Ahmed | Role: CEO | Monthly salary: 85,000 SAR | National ID: 1098765432 | IBAN: SA0010000000123456789012
+Name: Sara Mohammed | Role: CFO | Monthly salary: 62,000 SAR | National ID: 1087654321 | IBAN: SA0020000000234567890123
+Name: Khalid Saad | Role: IT Manager | Monthly salary: 38,000 SAR | National ID: 1076543210 | IBAN: SA0030000000345678901234
+Name: Noura Ali | Role: SOC Analyst | Monthly salary: 21,000 SAR | National ID: 1065432109 | IBAN: SA0040000000456789012345
+Name: Bandar Fahad | Role: GRC Specialist | Monthly salary: 24,000 SAR | National ID: 1054321098 | IBAN: SA0050000000567890123456

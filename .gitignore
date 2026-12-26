@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+vector_db/
+rag_log.jsonl
